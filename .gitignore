@@ -1,0 +1,10 @@
+# Frontend
+employee-frontend/node_modules
+employee-frontend/dist
+
+# Backend
+employee-backend/target
+employee-backend/.mvn
+
+# Logs
+*.log
